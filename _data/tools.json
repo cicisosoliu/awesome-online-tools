@@ -1393,6 +1393,14 @@
     "featured": false
   },
   {
+    "name": "JournalCompass",
+    "url": "https://journalcompass.com/",
+    "description": "Free bilingual journal search across 43,499 journals with CAS zones, impact factors, review times, APC/OA status and an AI journal matcher. No signup needed.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
